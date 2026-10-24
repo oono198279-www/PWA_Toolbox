@@ -111,7 +111,7 @@
 
   // Service Worker
   if ('serviceWorker' in navigator) {
-    try { await navigator.serviceWorker.register('./sw.js'); } catch {}
+    try { const reg = await navigator.serviceWorker.register('./sw.js?v=1.0.25', { updateViaCache: 'none' }); await reg.update(); } catch {}
   }
 
   // ------- 以下はUIユーティリティ -------

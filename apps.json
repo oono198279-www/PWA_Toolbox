@@ -136,6 +136,14 @@
     "url": "https://oono198279-www.github.io/CNC-Dual-Viewer/"
   },
   {
+    "id": "Nebula-Strike",
+    "name": "Nebula Strike",
+    "icon": "https://oono198279-www.github.io/Pinball-Arcade/icons/icon-192.png",
+    "tagline": "実機風ピンボールゲーム",
+    "description": "実機風ピンボールゲーム",
+    "url": "https://oono198279-www.github.io/Pinball-Arcade/"
+  },
+  {
     "id": "PWA_Toolbox",
     "name": " PWA🧰Toolbox",
     "icon": "https://oono198279-www.github.io/PWA_Toolbox/icons/icon-192.png",
