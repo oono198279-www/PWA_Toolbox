@@ -3,8 +3,8 @@
     "id": "production-finish-predictor",
     "name": "生産完了予測",
     "icon": "https://oono198279-www.github.io/production_finish_predictor/icons/icon-192.png",
-    "tagline": "日産数と出来高から終了時刻を算出",
-    "description": "日産数・現在の出来高・現在時刻から、残り個数、所要時間、終了予定時刻を計算します。自働盤の連続加工向けに、翌日表記や製品別CT・可動率設定にも対応。",
+    "tagline": "生産の終了予定と現在の可動率を算出",
+    "description": "日産数・出来高・現在時刻から、残り個数と終了予定時刻を予測します。開始時刻を入力すると、製品ごとの登録CTを基に、現在の可動率（参考値）と理論・実績の所要時間の差を確認できます。日付またぎに対応し、全体一覧では両方の結果をまとめて表示します。",
     "url": "https://oono198279-www.github.io/production_finish_predictor/"
   },
   {
