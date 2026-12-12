@@ -150,6 +150,14 @@
     "tagline": "ランチャアプリ",
     "description": "各アプリを格納",
     "url": "https://oono198279-www.github.io/PWA_Toolbox/"
+  },
+  {
+    "id": "PDF-Mono-Compressor",
+    "name": "PDF Mono Compressor",
+    "icon": "https://oono198279-www.github.io/PDF-Mono-Compressor/icons/icon-192.png",
+    "tagline": "スキャンPDF軽量化",
+    "description": "スキャンPDFを白黒2値化して大幅に軽量化。赤い確認印の保持にも対応。",
+    "url": "https://oono198279-www.github.io/PDF-Mono-Compressor/"
   }
 
 ]
