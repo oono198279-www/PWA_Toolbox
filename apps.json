@@ -8,84 +8,12 @@
     "url": "https://oono198279-www.github.io/production_finish_predictor/"
   },
   {
-    "id": "ResizeImagesForIcons",
-    "name": "アイコンリサイズツール",
-    "icon": "https://oono198279-www.github.io/Resize-images-for-icons/icon-192.png",
-    "tagline": "PWA用アイコンを一括生成",
-    "description": "画像を中央で正方形に切り抜き、180・192・512pxのPNGへ一括変換\nZIPまたは個別PNGで保存",
-    "url": "https://oono198279-www.github.io/Resize-images-for-icons/"
-  },
-  {
-  "id": "pdf-merge-editor",
-  "name": "PDF結合・編集するやーᐕ)つ",
-  "icon": "https://oono198279-www.github.io/PDF-Merge-Editor/icon-192.png",
-  "tagline": "オフラインでPDFを結合・並べ替え・回転・削除",
-  "description": "複数のPDFを結合し、ページの並べ替え・回転・削除・複製をブラウザ内だけで行えます。PDFは外部へ送信されず、ローカルで処理されます。",
-  "url": "https://oono198279-www.github.io/PDF-Merge-Editor/"
-  },
-  {
-    "id": "120DEG",
-    "name": "120°面補正ツール",
-    "icon": "https://oono198279-www.github.io/120DEG/icons/icon-192.png",
-    "tagline": "120°面の補正値を算出",
-    "description": "現在値と目標値から、120°面の追加Z送り量や角度調整に必要なX補正量を算出",
-    "url": "https://oono198279-www.github.io/120DEG/"
-  },
-  {
-    "id": "MeasurementEntryTable",
-    "name": "測定値記入表",
-    "icon": "https://oono198279-www.github.io/Measurement_entry_table/icons/icon-192.png",
-    "tagline": "測定値を入力して管理値を判定",
-    "description": "測定値を入力するとOK・警告・NGを表示\n製品・測定箇所・規格値・記録枠・略図を設定可能",
-    "url": "https://oono198279-www.github.io/Measurement_entry_table/"
-  },
-  {
-    "id": "Work_pace_PWA",
-    "name": "作業ペース計測ツール",
-    "icon": "https://oono198279-www.github.io/work-pace-pwa/icons/icon-192.png",
-    "tagline": "ノルマ完了時間を算出",
-    "description": "1ロットの作業時間から、ノルマ完了時間を算出",
-    "url": "https://oono198279-www.github.io/work-pace-pwa/"
-  },
-  {
-    "id": "Pareto_PWA",
-    "name": "パレート図作成ツール",
-    "icon": "https://oono198279-www.github.io/Pareto_PWA/icon-192.png",
-    "tagline": "パレート図のPNGを生成",
-    "description": "Excelの縦並びテーブルをコピペする事によりパレート図を生成\n項目名と値を手入力でも可能",
-    "url": "https://oono198279-www.github.io/Pareto_PWA/"
-  },
-  {
-    "id": "CycleTimer",
-    "name": "CT計測",
-    "icon": "https://oono198279-www.github.io/CycleTimer/icons/icon-192.png",
-    "tagline": "CT平均値や所要時間を算出",
-    "description": "現場での作業サイクルタイムを素早く計測するPWA\nCT平均値や目標数までの所要時間をリアルタイム算出",
-    "url": "https://oono198279-www.github.io/CycleTimer/"
-  },
-  {
     "id": "ProductionForecast",
     "name": "生産予定PWA",
     "icon": "https://oono198279-www.github.io/Production-Forecast/icon-192.png",
     "tagline": "日産予定数を算出",
     "description": "月産数、稼動日、設備台数、追加発注などから\n日産予定数とその累積を算出",
     "url": "https://oono198279-www.github.io/Production-Forecast/"
-  },
-  {
-    "id": "ControlChart",
-    "name": "管理図用テーブル",
-    "icon": "https://oono198279-www.github.io/Control_chart/icons/icon-192.png",
-    "tagline": "サンプルデータからx̃とRを算出",
-    "description": "中央値、最大値と最小値の差を算出",
-    "url": "https://oono198279-www.github.io/Control_chart/"
-  },
-    {
-    "id": "ControlChart",
-    "name": "管理図用テーブル②",
-    "icon": "https://oono198279-www.github.io/Control_chart2/icon-192.png",
-    "tagline": "サンプルデータからRとx̃またはx̄を算出",
-    "description": "最大値と最小値の差と中央値または平均値を算出\n4列×4チャンネルで16項目に対応",
-    "url": "https://oono198279-www.github.io/Control_chart2/"
   },
   {
     "id": "CoreSim",
@@ -104,12 +32,20 @@
     "url": "https://oono198279-www.github.io/steel_stock_calc/"
   },
   {
-    "id": "Tool_setup",
-    "name": "バイト取付",
-    "icon": "https://oono198279-www.github.io/lathe_tool_setup/icon-192.png",
-    "tagline": "手研ぎバイト取付用",
-    "description": "バイトの形状から取付位置を算出",
-    "url": "https://oono198279-www.github.io/lathe_tool_setup/"
+    "id": "Work_pace_PWA",
+    "name": "作業ペース計測ツール",
+    "icon": "https://oono198279-www.github.io/work-pace-pwa/icons/icon-192.png",
+    "tagline": "ノルマ完了時間を算出",
+    "description": "1ロットの作業時間から、ノルマ完了時間を算出",
+    "url": "https://oono198279-www.github.io/work-pace-pwa/"
+  },
+  {
+    "id": "CycleTimer",
+    "name": "CT計測",
+    "icon": "https://oono198279-www.github.io/CycleTimer/icons/icon-192.png",
+    "tagline": "CT平均値や所要時間を算出",
+    "description": "現場での作業サイクルタイムを素早く計測するPWA\nCT平均値や目標数までの所要時間をリアルタイム算出",
+    "url": "https://oono198279-www.github.io/CycleTimer/"
   },
   {
     "id": "StopWatch",
@@ -120,12 +56,36 @@
     "url": "https://miyoko-web.github.io/stopwatch-pwa/"
   },
   {
-    "id": "TapCount",
-    "name": "TapCount",
-    "icon": "https://oono198279-www.github.io/TapCount/icons/icon-192.png",
-    "tagline": "写真をタップして対象物をカウント",
-    "description": "写真上の対象物をタップしてマーキングし、スタンプ数をカウント。Undo・Redo、画像移動・ピンチズーム、スタンプ種類・サイズ・色変更、PNG保存、作業状態の自動保存・復元に対応。画像データは端末内だけで処理されます。",
-    "url": "https://oono198279-www.github.io/TapCount/"
+    "id": "MeasurementEntryTable",
+    "name": "測定値記入表",
+    "icon": "https://oono198279-www.github.io/Measurement_entry_table/icons/icon-192.png",
+    "tagline": "測定値を入力して管理値を判定",
+    "description": "測定値を入力するとOK・警告・NGを表示\n製品・測定箇所・規格値・記録枠・略図を設定可能",
+    "url": "https://oono198279-www.github.io/Measurement_entry_table/"
+  },
+  {
+    "id": "ControlChart",
+    "name": "管理図用テーブル",
+    "icon": "https://oono198279-www.github.io/Control_chart/icons/icon-192.png",
+    "tagline": "サンプルデータからx̃とRを算出",
+    "description": "中央値、最大値と最小値の差を算出",
+    "url": "https://oono198279-www.github.io/Control_chart/"
+  },
+  {
+    "id": "ControlChart",
+    "name": "管理図用テーブル②",
+    "icon": "https://oono198279-www.github.io/Control_chart2/icon-192.png",
+    "tagline": "サンプルデータからRとx̃またはx̄を算出",
+    "description": "最大値と最小値の差と中央値または平均値を算出\n4列×4チャンネルで16項目に対応",
+    "url": "https://oono198279-www.github.io/Control_chart2/"
+  },
+  {
+    "id": "Pareto_PWA",
+    "name": "パレート図作成ツール",
+    "icon": "https://oono198279-www.github.io/Pareto_PWA/icon-192.png",
+    "tagline": "パレート図のPNGを生成",
+    "description": "Excelの縦並びテーブルをコピペする事によりパレート図を生成\n項目名と値を手入力でも可能",
+    "url": "https://oono198279-www.github.io/Pareto_PWA/"
   },
   {
     "id": "CNC-Dual-Viewer",
@@ -136,20 +96,28 @@
     "url": "https://oono198279-www.github.io/CNC-Dual-Viewer/"
   },
   {
-    "id": "Nebula-Strike",
-    "name": "Nebula Strike",
-    "icon": "https://oono198279-www.github.io/Pinball-Arcade/icons/icon-192.png",
-    "tagline": "実機風ピンボールゲーム",
-    "description": "実機風ピンボールゲーム",
-    "url": "https://oono198279-www.github.io/Pinball-Arcade/"
+    "id": "120DEG",
+    "name": "120°面補正ツール",
+    "icon": "https://oono198279-www.github.io/120DEG/icons/icon-192.png",
+    "tagline": "120°面の補正値を算出",
+    "description": "現在値と目標値から、120°面の追加Z送り量や角度調整に必要なX補正量を算出",
+    "url": "https://oono198279-www.github.io/120DEG/"
   },
   {
-    "id": "PWA_Toolbox",
-    "name": " PWA🧰Toolbox",
-    "icon": "https://oono198279-www.github.io/PWA_Toolbox/icons/icon-192.png",
-    "tagline": "ランチャアプリ",
-    "description": "各アプリを格納",
-    "url": "https://oono198279-www.github.io/PWA_Toolbox/"
+    "id": "Tool_setup",
+    "name": "バイト取付",
+    "icon": "https://oono198279-www.github.io/lathe_tool_setup/icon-192.png",
+    "tagline": "手研ぎバイト取付用",
+    "description": "バイトの形状から取付位置を算出",
+    "url": "https://oono198279-www.github.io/lathe_tool_setup/"
+  },
+  {
+  "id": "pdf-merge-editor",
+  "name": "PDF結合・編集するやーᐕ)つ",
+  "icon": "https://oono198279-www.github.io/PDF-Merge-Editor/icon-192.png",
+  "tagline": "オフラインでPDFを結合・並べ替え・回転・削除",
+  "description": "複数のPDFを結合し、ページの並べ替え・回転・削除・複製をブラウザ内だけで行えます。PDFは外部へ送信されず、ローカルで処理されます。",
+  "url": "https://oono198279-www.github.io/PDF-Merge-Editor/"
   },
   {
     "id": "PDF-Mono-Compressor",
@@ -160,12 +128,43 @@
     "url": "https://oono198279-www.github.io/PDF-Mono-Compressor/"
   },
   {
+    "id": "ResizeImagesForIcons",
+    "name": "アイコンリサイズツール",
+    "icon": "https://oono198279-www.github.io/Resize-images-for-icons/icon-192.png",
+    "tagline": "PWA用アイコンを一括生成",
+    "description": "画像を中央で正方形に切り抜き、180・192・512pxのPNGへ一括変換\nZIPまたは個別PNGで保存",
+    "url": "https://oono198279-www.github.io/Resize-images-for-icons/"
+  },
+  {
+    "id": "TapCount",
+    "name": "TapCount",
+    "icon": "https://oono198279-www.github.io/TapCount/icons/icon-192.png",
+    "tagline": "写真をタップして対象物をカウント",
+    "description": "写真上の対象物をタップしてマーキングし、スタンプ数をカウント。Undo・Redo、画像移動・ピンチズーム、スタンプ種類・サイズ・色変更、PNG保存、作業状態の自動保存・復元に対応。画像データは端末内だけで処理されます。",
+    "url": "https://oono198279-www.github.io/TapCount/"
+  },
+  {
+    "id": "Nebula-Strike",
+    "name": "Nebula Strike",
+    "icon": "https://oono198279-www.github.io/Pinball-Arcade/icons/icon-192.png",
+    "tagline": "実機風ピンボールゲーム",
+    "description": "実機風ピンボールゲーム",
+    "url": "https://oono198279-www.github.io/Pinball-Arcade/"
+  },
+  {
     "id": "Type-Arcade-JP",
     "name": "TYPE ARCADE JP",
     "icon": "https://oono198279-www.github.io/Type-Arcade-JP/assets/icons/icon-192.png",
     "tagline": "日本語ローマ字入力対応ゲーム",
     "description": "日本語ローマ字入力対応のタイピング練習＆アーケードゲーム",
     "url": "https://oono198279-www.github.io/Type-Arcade-JP/"
+  },
+  {
+    "id": "PWA_Toolbox",
+    "name": " PWA🧰Toolbox",
+    "icon": "https://oono198279-www.github.io/PWA_Toolbox/icons/icon-192.png",
+    "tagline": "ランチャアプリ",
+    "description": "各アプリを格納",
+    "url": "https://oono198279-www.github.io/PWA_Toolbox/"
   }
-
 ]
