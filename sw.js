@@ -1,4 +1,4 @@
-const VERSION = 'v1.0.26';
+const VERSION = 'v1.0.27';
 const CORE = [
   './',
   './index.html',
