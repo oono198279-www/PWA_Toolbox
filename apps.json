@@ -158,6 +158,14 @@
     "tagline": "スキャンPDF軽量化",
     "description": "スキャンPDFを白黒2値化して大幅に軽量化。赤い確認印の保持にも対応。",
     "url": "https://oono198279-www.github.io/PDF-Mono-Compressor/"
+  },
+  {
+    "id": "Type-Arcade-JP",
+    "name": "TYPE ARCADE JP",
+    "icon": "https://oono198279-www.github.io/Type-Arcade-JP/assets/icons/icon-192.png",
+    "tagline": "日本語ローマ字入力対応ゲーム",
+    "description": "日本語ローマ字入力対応のタイピング練習＆アーケードゲーム",
+    "url": "https://oono198279-www.github.io/Type-Arcade-JP/"
   }
 
 ]
