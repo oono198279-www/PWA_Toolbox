@@ -88,6 +88,14 @@
     "url": "https://oono198279-www.github.io/Pareto_PWA/"
   },
   {
+    "id": "Turning-3D-Maker",
+    "name": "Turning 3D Maker",
+    "icon": "https://oono198279-www.github.io/Turning-3D-Maker/icons/icon-192.png",
+    "tagline": "旋削部品を3Dと断面図で確認",
+    "description": "架空の段付き軸を回転・拡大して確認できます。公開版は閲覧専用です。HTMLを端末に保存して開くと、オフラインで寸法編集・JSON入出力・GLB出力ができます。",
+    "url": "https://oono198279-www.github.io/Turning-3D-Maker/"
+  },
+  {
     "id": "CNC-Dual-Viewer",
     "name": "CNC Dual Viewer",
     "icon": "https://oono198279-www.github.io/CNC-Dual-Viewer/icons/icon-192.png",
