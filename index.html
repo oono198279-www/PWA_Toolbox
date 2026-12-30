@@ -2,7 +2,7 @@
 <html lang="ja">
 <head>
 <meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width,initial-scale=1" />
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
 <title>PWA 🧰 Toolbox</title>
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#0a84ff">
@@ -35,7 +35,7 @@
   
   /* ▼ 本体 ▼ */
   header{position:sticky;top:0;background:linear-gradient(#fff,rgba(255,255,255,.7));
-    backdrop-filter:saturate(180%) blur(8px);padding:16px 20px;border-bottom:1px solid #eee;z-index:10}
+    backdrop-filter:saturate(180%) blur(8px);display:flex;align-items:center;justify-content:space-between;padding:calc(8px + env(safe-area-inset-top)) 18px 8px;border-bottom:1px solid #eee;z-index:10}
   h1{margin:0;font-size:20px;letter-spacing:.02em}
   main{padding:18px}
   .grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
@@ -54,6 +54,31 @@
   .btn.primary{background:var(--theme);color:#fff}
   .btn.ghost{background:#eef3ff;color:#0a4b9f}
   .open .body{display:block}
+  header,main{padding-left:max(18px,env(safe-area-inset-left));padding-right:max(18px,env(safe-area-inset-right))}
+  main{padding-bottom:calc(18px + env(safe-area-inset-bottom))}
+  .btn{display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;
+    min-height:44px;font:700 14px system-ui;cursor:pointer}
+  .actions{gap:6px}
+  .actions .btn{flex:1;padding:8px 4px;white-space:nowrap}
+  .actions .qr{flex:1.35}
+  html:has(#share[open]){overflow:hidden}
+  #share{box-sizing:border-box;border:0;margin:0;width:100%;max-width:none;height:100%;height:100dvh;
+    max-height:none;color:var(--ink);background:var(--bg);overscroll-behavior:contain;
+    padding:calc(12px + env(safe-area-inset-top)) max(16px,env(safe-area-inset-right))
+      calc(20px + env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left))}
+  #share[open]{display:flex;flex-direction:column}
+  #close{align-self:flex-end;flex:none;width:44px;font-size:26px;border-radius:50%}
+  .content{margin:auto;text-align:center;width:min(100%,420px);overflow-wrap:anywhere}
+  .content h2{font-size:21px;margin:12px 0 20px}
+  #code svg{display:block;width:100%;height:auto;shape-rendering:crispEdges;border-radius:12px}
+  #url{font-size:15px;line-height:1.5;user-select:all}
+  #copy{width:100%}
+  @media (orientation:landscape) and (max-height:540px){
+    .content{display:grid;width:min(100%,720px);grid-template-columns:min(60vh,42%) 1fr;
+      column-gap:20px;align-items:center}
+    #code{grid-row:1/4}
+    .content h2,#url{margin:6px 0}
+  }
 </style>
 </head>
 <body>
@@ -66,11 +91,21 @@
   </div>
 
   <!-- 本体 -->
-  <header><h1>PWA 🧰 Toolbox</h1></header>
+  <header><h1>PWA 🧰 Toolbox</h1><button id="selfShare" class="btn ghost" aria-label="Toolboxを共有">共有</button></header>
+  <dialog id="share" aria-labelledby="name">
+    <button class="btn ghost" id="close" aria-label="閉じる" autofocus>×</button>
+    <div class="content">
+      <h2 id="name"></h2>
+      <div id="code" role="img" aria-label="QRコード"></div>
+      <p id="url"></p>
+      <button class="btn primary" id="copy" aria-live="polite">URLをコピー</button>
+    </div>
+  </dialog>
   <main><section class="grid" id="grid"></section></main>
 
   <script type="application/json" id="apps-fallback">[]</script>
 
+<script src="./vendor/qrcode.js"></script>
 <script>
 (async function () {
   const grid = document.getElementById('grid');
@@ -91,6 +126,48 @@
   document.addEventListener('DOMContentLoaded', hideSplash, { once: true });
   window.addEventListener('load', hideSplash, { once: true });
 
+  const dialog = document.getElementById('share');
+  const code = document.getElementById('code');
+  const copy = document.getElementById('copy');
+  const timers = new WeakMap();
+  let position;
+  document.getElementById('close').onclick = () => dialog.close();
+  dialog.onclose = () => {
+    code.replaceChildren();
+    window.scrollTo(...position);
+  };
+
+  async function copyUrl(button, url, label) {
+    try {
+      await navigator.clipboard.writeText(url);
+      clearTimeout(timers.get(button));
+      button.textContent = 'コピー済';
+      timers.set(button, setTimeout(() => button.textContent = label, 1800));
+    } catch {
+      prompt('手動でコピーしてください', url);
+    }
+  }
+
+  function showShare(app) {
+    position = [scrollX, scrollY];
+    document.getElementById('name').textContent = app.name;
+    document.getElementById('url').textContent = app.url;
+    copy.textContent = 'URLをコピー';
+    copy.onclick = () => copyUrl(copy, app.url, 'URLをコピー');
+    try {
+      qrcode.stringToBytes = qrcode.stringToBytesFuncs['UTF-8'];
+      const qr = qrcode(0, 'M');
+      qr.addData(app.url);
+      qr.make();
+      // 1セル4単位、上下左右に4セル分の白い余白。
+      code.innerHTML = qr.createSvgTag(4, 16);
+    } catch {
+      code.textContent = 'QRコードを生成できませんでした';
+    }
+    dialog.showModal();
+    dialog.scrollTop = 0;
+  }
+
   // apps.json を取得 → カード描画
   let apps = [];
   try {
@@ -109,9 +186,14 @@
     apps.forEach(app => grid.appendChild(renderCard(app)));
   }
 
+  const toolbox = apps.find(app => app.id === 'PWA_Toolbox') || {
+    name: 'PWA 🧰 Toolbox', url: 'https://oono198279-www.github.io/PWA_Toolbox/'
+  };
+  document.getElementById('selfShare').onclick = () => showShare(toolbox);
+
   // Service Worker
   if ('serviceWorker' in navigator) {
-    try { const reg = await navigator.serviceWorker.register('./sw.js?v=1.0.25', { updateViaCache: 'none' }); await reg.update(); } catch {}
+    try { const reg = await navigator.serviceWorker.register('./sw.js?v=1.0.28', { updateViaCache: 'none' }); await reg.update(); } catch {}
   }
 
   // ------- 以下はUIユーティリティ -------
@@ -133,15 +215,15 @@
     body.innerHTML = `
       <div class="desc">${esc(app.description || '')}</div>
       <div class="actions">
-        <a class="btn primary" href="${app.url}" target="_blank" rel="noopener">開く</a>
-        <button class="btn ghost" type="button">リンク</button>
+        <a class="btn primary" href="${esc(app.url)}" target="_blank" rel="noopener">開く</a>
+        <button class="btn ghost" type="button" aria-live="polite">リンク</button>
+        <button class="btn ghost qr" type="button">QRコード</button>
       </div>`;
 
     head.onclick = () => card.classList.toggle('open');
-    body.querySelector('.btn.ghost').onclick = async () => {
-      try { await navigator.clipboard.writeText(app.url); alert('URLをコピーしました'); }
-      catch { prompt('コピーできない環境です。手動でコピーしてください：', app.url); }
-    };
+    const link = body.querySelector('.ghost');
+    link.onclick = () => copyUrl(link, app.url, 'リンク');
+    body.querySelector('.qr').onclick = () => showShare(app);
 
     card.append(head, body);
     return card;
